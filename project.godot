@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="infcalc"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.6", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Calculator="*res://scripts/calculator.gd"
+Formatter="*res://scripts/formatter.gd"
+
+[display]
+
+window/size/viewport_width=1700
+window/size/viewport_height=960
+window/size/window_width_override=1700
+window/size/window_height_override=960
+
+[dotnet]
+
+project/assembly_name="infcalc"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
